@@ -134,6 +134,24 @@ abstract class AppLocalizations {
   /// **'My Account'**
   String get profileTitle;
 
+  /// No description provided for @finance.
+  ///
+  /// In en, this message translates to:
+  /// **'Finance'**
+  String get finance;
+
+  /// No description provided for @goals.
+  ///
+  /// In en, this message translates to:
+  /// **'Goals'**
+  String get goals;
+
+  /// No description provided for @supplies.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplies'**
+  String get supplies;
+
   /// No description provided for @onboardingSkip.
   ///
   /// In en, this message translates to:
@@ -727,6 +745,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Savings Rate'**
   String get savingsRate;
+
+  /// No description provided for @incomeSources.
+  ///
+  /// In en, this message translates to:
+  /// **'Income Sources'**
+  String get incomeSources;
+
+  /// No description provided for @addIncomeSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Income Source'**
+  String get addIncomeSource;
+
+  /// No description provided for @netMonthlyIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Net Monthly Income'**
+  String get netMonthlyIncome;
+
+  /// No description provided for @recurringIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Recurring Income'**
+  String get recurringIncome;
+
+  /// No description provided for @additionalIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Additional Income'**
+  String get additionalIncome;
+
+  /// No description provided for @deductions.
+  ///
+  /// In en, this message translates to:
+  /// **'Deductions'**
+  String get deductions;
+
+  /// No description provided for @incomeTimeline.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Income Timeline'**
+  String get incomeTimeline;
+
+  /// No description provided for @noIncomeSources.
+  ///
+  /// In en, this message translates to:
+  /// **'No income sources yet'**
+  String get noIncomeSources;
+
+  /// No description provided for @addIncomeSourceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your salary and other income sources'**
+  String get addIncomeSourceHint;
+
+  /// No description provided for @deleteIncomeSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Income Source'**
+  String get deleteIncomeSource;
+
+  /// No description provided for @deleteConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this source?'**
+  String get deleteConfirmation;
+
+  /// No description provided for @delete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get delete;
+
+  /// No description provided for @incomeSourceName.
+  ///
+  /// In en, this message translates to:
+  /// **'Source Name'**
+  String get incomeSourceName;
+
+  /// No description provided for @incomeType.
+  ///
+  /// In en, this message translates to:
+  /// **'Income Type'**
+  String get incomeType;
+
+  /// No description provided for @tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Tag'**
+  String get tag;
+
+  /// No description provided for @tagOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Tag (optional)'**
+  String get tagOptional;
+
+  /// No description provided for @recurring.
+  ///
+  /// In en, this message translates to:
+  /// **'Recurring Income'**
+  String get recurring;
+
+  /// No description provided for @recurringMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeats every month'**
+  String get recurringMonthly;
+
+  /// No description provided for @dayOfMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Day of month received'**
+  String get dayOfMonth;
+
+  /// No description provided for @saveIncomeSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Income Source'**
+  String get saveIncomeSource;
+
+  /// No description provided for @debts.
+  ///
+  /// In en, this message translates to:
+  /// **'Installments'**
+  String get debts;
+
+  /// No description provided for @budgetLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Spending Limits'**
+  String get budgetLimits;
+
+  /// No description provided for @comingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming Soon'**
+  String get comingSoon;
 }
 
 class _AppLocalizationsDelegate

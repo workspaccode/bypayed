@@ -27,6 +27,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get profileTitle => 'My Account';
 
   @override
+  String get finance => 'Finance';
+
+  @override
+  String get goals => 'Goals';
+
+  @override
+  String get supplies => 'Supplies';
+
+  @override
   String get onboardingSkip => 'Skip';
 
   @override
@@ -325,4 +334,74 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get savingsRate => 'Savings Rate';
+
+  @override
+  String get incomeSources => 'Income Sources';
+
+  @override
+  String get addIncomeSource => 'Add Income Source';
+
+  @override
+  String get netMonthlyIncome => 'Net Monthly Income';
+
+  @override
+  String get recurringIncome => 'Recurring Income';
+
+  @override
+  String get additionalIncome => 'Additional Income';
+
+  @override
+  String get deductions => 'Deductions';
+
+  @override
+  String get incomeTimeline => 'Monthly Income Timeline';
+
+  @override
+  String get noIncomeSources => 'No income sources yet';
+
+  @override
+  String get addIncomeSourceHint => 'Add your salary and other income sources';
+
+  @override
+  String get deleteIncomeSource => 'Delete Income Source';
+
+  @override
+  String get deleteConfirmation =>
+      'Are you sure you want to delete this source?';
+
+  @override
+  String get delete => 'Delete';
+
+  @override
+  String get incomeSourceName => 'Source Name';
+
+  @override
+  String get incomeType => 'Income Type';
+
+  @override
+  String get tag => 'Tag';
+
+  @override
+  String get tagOptional => 'Tag (optional)';
+
+  @override
+  String get recurring => 'Recurring Income';
+
+  @override
+  String get recurringMonthly => 'Repeats every month';
+
+  @override
+  String get dayOfMonth => 'Day of month received';
+
+  @override
+  String get saveIncomeSource => 'Save Income Source';
+
+  @override
+  String get debts => 'Installments';
+
+  @override
+  String get budgetLimits => 'Spending Limits';
+
+  @override
+  String get comingSoon => 'Coming Soon';
 }

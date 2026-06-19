@@ -24,6 +24,8 @@ class CustomBottomNav extends StatefulWidget {
 class _CustomBottomNavState extends State<CustomBottomNav> {
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return SizedBox(
       height: 80,
       child: Stack(
@@ -50,37 +52,51 @@ class _CustomBottomNavState extends State<CustomBottomNav> {
               ),
               child: Row(
                 children: [
+                  // 🏠 الرئيسية
                   Expanded(
                     child: CustomBottomNavItem(
                       icon: Icons.home_rounded,
-                      label: AppLocalizations.of(context)!.home,
+                      label: l10n.home,
                       isSelected: widget.currentIndex == 0,
                       onTap: () => widget.onTap(0),
                     ),
                   ),
+                  // 💰 المالية
                   Expanded(
                     child: CustomBottomNavItem(
-                      icon: Icons.receipt_long_rounded,
-                      label: AppLocalizations.of(context)!.transactions,
+                      icon: Icons.account_balance_wallet_rounded,
+                      label: l10n.finance,
                       isSelected: widget.currentIndex == 1,
                       onTap: () => widget.onTap(1),
                     ),
                   ),
-                  const SizedBox(width: AppSpacing.space10 * 2),
+                  // FAB spacer
+                  const SizedBox(width: AppSpacing.space10 * 1.8),
+                  // ⭐ الأهداف
                   Expanded(
                     child: CustomBottomNavItem(
-                      icon: Icons.bar_chart_rounded,
-                      label: AppLocalizations.of(context)!.analytics,
+                      icon: Icons.flag_rounded,
+                      label: l10n.goals,
                       isSelected: widget.currentIndex == 2,
                       onTap: () => widget.onTap(2),
                     ),
                   ),
+                  // 🛒 المستلزمات
+                  Expanded(
+                    child: CustomBottomNavItem(
+                      icon: Icons.shopping_bag_rounded,
+                      label: l10n.supplies,
+                      isSelected: widget.currentIndex == 3,
+                      onTap: () => widget.onTap(3),
+                    ),
+                  ),
+                  // 👤 الملف
                   Expanded(
                     child: CustomBottomNavItem(
                       icon: Icons.person_rounded,
-                      label: AppLocalizations.of(context)!.profile,
-                      isSelected: widget.currentIndex == 3,
-                      onTap: () => widget.onTap(3),
+                      label: l10n.profile,
+                      isSelected: widget.currentIndex == 4,
+                      onTap: () => widget.onTap(4),
                     ),
                   ),
                 ],

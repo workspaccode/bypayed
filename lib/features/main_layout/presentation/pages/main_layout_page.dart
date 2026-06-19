@@ -1,12 +1,16 @@
 import 'package:bypayed/core/di/injection_container.dart';
 import 'package:bypayed/features/analytics/presentation/cubit/analytics_cubit.dart';
-import 'package:bypayed/features/analytics/presentation/pages/analytics_page.dart';
 import 'package:bypayed/features/expenses/presentation/cubit/transaction_cubit.dart';
-import 'package:bypayed/features/expenses/presentation/pages/transactions_page.dart';
+import 'package:bypayed/features/debts/presentation/cubit/debts_cubit.dart';
+import 'package:bypayed/features/budget/presentation/cubit/budget_cubit.dart';
+import 'package:bypayed/features/finance/presentation/pages/finance_page.dart';
+import 'package:bypayed/features/goals/presentation/pages/goals_page.dart';
 import 'package:bypayed/features/home/presentation/pages/home_page.dart';
+import 'package:bypayed/features/income/presentation/cubit/income_cubit.dart';
 import 'package:bypayed/features/main_layout/presentation/widgets/custom_bottom_nav.dart';
 import 'package:bypayed/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:bypayed/features/profile/presentation/pages/profile_page.dart';
+import 'package:bypayed/features/supplies/presentation/pages/supplies_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -29,13 +33,17 @@ class _MainLayoutPageState extends State<MainLayoutPage> {
     sl<TransactionCubit>().getTransactions();
     sl<AnalyticsCubit>().loadAnalytics();
     sl<ProfileCubit>().getProfileStats();
+    sl<IncomeCubit>().loadIncome();
+    sl<DebtsCubit>().loadDebts();
+    sl<BudgetCubit>().loadBudget();
 
     pages = [
       HomePage(
         onNavigateToTransactions: () => setState(() => currentIndex = 1),
       ),
-      const TransactionsPage(),
-      const AnalyticsPage(),
+      const FinancePage(),
+      const GoalsPage(),
+      const SuppliesPage(),
       const ProfilePage(),
     ];
   }
@@ -47,6 +55,9 @@ class _MainLayoutPageState extends State<MainLayoutPage> {
         BlocProvider.value(value: sl<TransactionCubit>()),
         BlocProvider.value(value: sl<AnalyticsCubit>()),
         BlocProvider.value(value: sl<ProfileCubit>()),
+        BlocProvider.value(value: sl<IncomeCubit>()),
+        BlocProvider.value(value: sl<DebtsCubit>()),
+        BlocProvider.value(value: sl<BudgetCubit>()),
       ],
       child: Scaffold(
         extendBody: true,

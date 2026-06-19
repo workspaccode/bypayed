@@ -27,6 +27,15 @@ class AppLocalizationsAr extends AppLocalizations {
   String get profileTitle => 'حسابي';
 
   @override
+  String get finance => 'المالية';
+
+  @override
+  String get goals => 'الأهداف';
+
+  @override
+  String get supplies => 'المستلزمات';
+
+  @override
   String get onboardingSkip => 'تخطي';
 
   @override
@@ -325,4 +334,73 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get savingsRate => 'معدل إدخار';
+
+  @override
+  String get incomeSources => 'مصادر الدخل';
+
+  @override
+  String get addIncomeSource => 'إضافة مصدر دخل';
+
+  @override
+  String get netMonthlyIncome => 'صافي الدخل الشهري';
+
+  @override
+  String get recurringIncome => 'دخل ثابت';
+
+  @override
+  String get additionalIncome => 'دخل إضافي';
+
+  @override
+  String get deductions => 'استقطاعات';
+
+  @override
+  String get incomeTimeline => 'جدول الدخل الشهري';
+
+  @override
+  String get noIncomeSources => 'لا توجد مصادر دخل بعد';
+
+  @override
+  String get addIncomeSourceHint => 'أضف راتبك ومصادر دخلك الأخرى';
+
+  @override
+  String get deleteIncomeSource => 'حذف مصدر الدخل';
+
+  @override
+  String get deleteConfirmation => 'هل أنت متأكد من حذف هذا المصدر؟';
+
+  @override
+  String get delete => 'حذف';
+
+  @override
+  String get incomeSourceName => 'اسم المصدر';
+
+  @override
+  String get incomeType => 'نوع الدخل';
+
+  @override
+  String get tag => 'وسم';
+
+  @override
+  String get tagOptional => 'وسم (اختياري)';
+
+  @override
+  String get recurring => 'دخل متكرر';
+
+  @override
+  String get recurringMonthly => 'يتكرر كل شهر';
+
+  @override
+  String get dayOfMonth => 'يوم الاستلام في الشهر';
+
+  @override
+  String get saveIncomeSource => 'حفظ مصدر الدخل';
+
+  @override
+  String get debts => 'الأقساط';
+
+  @override
+  String get budgetLimits => 'حدود الإنفاق';
+
+  @override
+  String get comingSoon => 'قريباً';
 }
