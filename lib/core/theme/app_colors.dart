@@ -76,8 +76,7 @@ class AppColors {
 
   /// Returns [color] with the given [opacity] (0.0 → 1.0).
   static Color withAlpha(Color color, double opacity) {
-    final a = (opacity * 255).round().clamp(0, 255);
-    return Color.fromARGB(a, color.red, color.green, color.blue);
+    return color.withValues(alpha: opacity);
   }
 
   /// Returns [primary] at [opacity] (0.0 → 1.0).

@@ -38,7 +38,6 @@ class AnalyticsCubit extends Cubit<AnalyticsState> {
       case AnalyticsPeriod.all:
         return null;
     }
-    return null;
   }
 
   DateTime? _getEndDate() {

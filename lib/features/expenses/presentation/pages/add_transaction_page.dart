@@ -21,7 +21,7 @@ import 'package:intl/intl.dart';
 class AddTransactionPage extends StatefulWidget {
   final bool initialIsExpense;
 
-  AddTransactionPage({super.key, this.initialIsExpense = true});
+  const AddTransactionPage({super.key, this.initialIsExpense = true});
 
   @override
   State<AddTransactionPage> createState() => _AddTransactionPageState();

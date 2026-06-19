@@ -245,19 +245,22 @@ class ProfilePage extends StatelessWidget {
                       label: AppLocalizations.of(context)!.exportCSV,
                       onTap: () async {
                         final cubit = context.read<ProfileCubit>();
+                        final localizations = AppLocalizations.of(context)!;
                         final scaffoldMessenger = ScaffoldMessenger.of(context);
                         try {
                           await cubit.exportToCsv();
+                          if (!context.mounted) return;
                           scaffoldMessenger.showSnackBar(
                             SnackBar(
-                              content: Text(AppLocalizations.of(context)!.exportSuccess),
+                              content: Text(localizations.exportSuccess),
                               duration: const Duration(seconds: 2),
                             ),
                           );
                         } catch (e) {
+                          if (!context.mounted) return;
                           scaffoldMessenger.showSnackBar(
                             SnackBar(
-                              content: Text('${AppLocalizations.of(context)!.exportError}: $e'),
+                              content: Text('${localizations.exportError}: $e'),
                               backgroundColor: AppColors.destructive,
                               duration: const Duration(seconds: 3),
                             ),

@@ -87,21 +87,12 @@ class ProfileCubit extends Cubit<ProfileState> {
       final file = File(filePath);
       await file.writeAsString(buffer.toString());
 
-      // Debug logs
-      final fileExists = await file.exists();
-      final fileSize = await file.length();
-      print('=== CSV Export Debug ===');
-      print('CSV rows: ${transactions.length}');
-      print('CSV path: $filePath');
-      print('File exists: $fileExists');
-      print('File size: $fileSize bytes');
-      print('CSV content preview:');
-      print(buffer.toString().split('\n').take(5).join('\n'));
-      print('========================');
-
-      await Share.shareXFiles([
-        XFile(filePath),
-      ], subject: 'Smart Expense - Transactions Export');
+      await SharePlus.instance.share(
+        ShareParams(
+          files: [XFile(filePath)],
+          subject: 'Smart Expense - Transactions Export',
+        ),
+      );
     } catch (e) {
       rethrow;
     }

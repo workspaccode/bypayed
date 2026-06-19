@@ -54,7 +54,7 @@ class SettingsRow extends StatelessWidget {
               ),
             ),
             // Trailing action
-            if (trailing != null) trailing!,
+            ?trailing,
           ],
         ),
       ),
