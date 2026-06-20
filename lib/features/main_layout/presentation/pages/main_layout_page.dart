@@ -3,6 +3,8 @@ import 'package:bypayed/features/analytics/presentation/cubit/analytics_cubit.da
 import 'package:bypayed/features/expenses/presentation/cubit/transaction_cubit.dart';
 import 'package:bypayed/features/debts/presentation/cubit/debts_cubit.dart';
 import 'package:bypayed/features/budget/presentation/cubit/budget_cubit.dart';
+import 'package:bypayed/features/goals/presentation/cubit/goals_cubit.dart';
+import 'package:bypayed/features/supplies/presentation/cubit/supplies_cubit.dart';
 import 'package:bypayed/features/finance/presentation/pages/finance_page.dart';
 import 'package:bypayed/features/goals/presentation/pages/goals_page.dart';
 import 'package:bypayed/features/home/presentation/pages/home_page.dart';
@@ -36,10 +38,13 @@ class _MainLayoutPageState extends State<MainLayoutPage> {
     sl<IncomeCubit>().loadIncome();
     sl<DebtsCubit>().loadDebts();
     sl<BudgetCubit>().loadBudget();
+    sl<GoalsCubit>().loadGoals();
+    sl<SuppliesCubit>().loadSupplies();
 
     pages = [
       HomePage(
         onNavigateToTransactions: () => setState(() => currentIndex = 1),
+        onNavigateToGoals: () => setState(() => currentIndex = 2),
       ),
       const FinancePage(),
       const GoalsPage(),
@@ -58,6 +63,8 @@ class _MainLayoutPageState extends State<MainLayoutPage> {
         BlocProvider.value(value: sl<IncomeCubit>()),
         BlocProvider.value(value: sl<DebtsCubit>()),
         BlocProvider.value(value: sl<BudgetCubit>()),
+        BlocProvider.value(value: sl<GoalsCubit>()),
+        BlocProvider.value(value: sl<SuppliesCubit>()),
       ],
       child: Scaffold(
         extendBody: true,

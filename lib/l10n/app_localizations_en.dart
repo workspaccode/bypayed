@@ -404,4 +404,487 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get comingSoon => 'Coming Soon';
+
+  @override
+  String get savingGoals => 'Saving Goals';
+
+  @override
+  String get savingGoalsTitle => 'Saving Goals & Plans';
+
+  @override
+  String get goalHighlight => 'Top Goal';
+
+  @override
+  String get totalProgress => 'Overall Progress';
+
+  @override
+  String get overallocationAlert =>
+      'Alert: Goal allocations exceed available income!';
+
+  @override
+  String get goalsTab => 'Buckets';
+
+  @override
+  String get priorityTab => 'Priority Matrix';
+
+  @override
+  String get addGoal => 'Add Saving Goal';
+
+  @override
+  String get editGoal => 'Edit Saving Goal';
+
+  @override
+  String get goalType => 'Goal Type';
+
+  @override
+  String get goalName => 'Goal Name';
+
+  @override
+  String get goalNameHint => 'e.g., House deposit, Summer trip';
+
+  @override
+  String get targetAmount => 'Target Amount';
+
+  @override
+  String get monthlyAllocation => 'Monthly Allocation';
+
+  @override
+  String get autoDeduct => 'Auto Deduct from Salary';
+
+  @override
+  String get autoDeductHint =>
+      'Deducted automatically during salary distribution';
+
+  @override
+  String get deadlineOptional => 'Target deadline (optional)';
+
+  @override
+  String get deadlineSet => 'Deadline';
+
+  @override
+  String get saveGoal => 'Save Saving Goal';
+
+  @override
+  String get priorityLabel => 'Priority';
+
+  @override
+  String get priorityStrength => 'Priority Strength';
+
+  @override
+  String get monthsRemaining => 'Expected duration';
+
+  @override
+  String get monthsUnit => 'months';
+
+  @override
+  String get noGoalsYet => 'No saving goals yet';
+
+  @override
+  String get goalsEmptyHint =>
+      'Set your goals (buy a car, trip, investment) to track your savings';
+
+  @override
+  String get createGoal => 'Create New Goal';
+
+  @override
+  String get goalDetail => 'Goal Details';
+
+  @override
+  String get suppliesTitle => 'Supplies & Subscriptions';
+
+  @override
+  String get personal => 'Personal';
+
+  @override
+  String get work => 'Work';
+
+  @override
+  String get homeCategory => 'Home';
+
+  @override
+  String get autoDeductFixed => 'Total Auto-Deducted Supplies';
+
+  @override
+  String get autoDeductLabel => 'Auto Deduct';
+
+  @override
+  String get autoDeductSupplyHint => 'Deducted as a main expense in Salary Day';
+
+  @override
+  String get linkedGoal => 'Linked to';
+
+  @override
+  String get nextRenewal => 'Next';
+
+  @override
+  String get payOrRenew => 'Pay / Renew';
+
+  @override
+  String get noSupplies => 'No supplies in this category';
+
+  @override
+  String get deleteSupply => 'Delete Supply';
+
+  @override
+  String get deleteSupplyConfirm =>
+      'Are you sure you want to delete this supply? This will cancel its reminders.';
+
+  @override
+  String get addSupply => 'Add New Supply';
+
+  @override
+  String get supplyName => 'Supply or Subscription Name';
+
+  @override
+  String get supplyNameHint => 'e.g., Netflix subscription, electricity bill';
+
+  @override
+  String get costLabel => 'Cost / Value';
+
+  @override
+  String get recurrenceLabel => 'Recurrence';
+
+  @override
+  String get monthly => 'Monthly';
+
+  @override
+  String get quarterly => 'Quarterly';
+
+  @override
+  String get yearly => 'Yearly';
+
+  @override
+  String get oneTime => 'One-time';
+
+  @override
+  String get nextDueDate => 'Next Renewal or Due Date';
+
+  @override
+  String get linkGoalOptional => 'Link to a savings goal (optional)';
+
+  @override
+  String get noLink => 'No Link';
+
+  @override
+  String get notesOptional => 'Additional notes';
+
+  @override
+  String get notesHint => 'Payment details, subscription numbers...';
+
+  @override
+  String get saveSupply => 'Save Supply';
+
+  @override
+  String get markPaidSuccess => 'Supply renewal recorded successfully!';
+
+  @override
+  String get salaryRitual => 'Salary Day Ritual 🎯';
+
+  @override
+  String get salaryRitualHeader => 'Monthly Salary Day Ritual';
+
+  @override
+  String get salaryRitualSubtitle =>
+      'Confirm the distribution items to automatically update buckets and supplies.';
+
+  @override
+  String get salaryRitualIntro => 'Salary Monthly Organization';
+
+  @override
+  String get stepTotalIncome => 'Total Monthly Income';
+
+  @override
+  String get stepTotalIncomeDesc =>
+      'Total of all active income sources and salaries.';
+
+  @override
+  String get stepDebts => 'Mandatory Installments & Debts';
+
+  @override
+  String get noDebts => 'No active installments currently.';
+
+  @override
+  String get stepSupplies => 'Fixed Supplies & Subscriptions';
+
+  @override
+  String get noSuppliesAuto => 'No automatically deducted subscriptions.';
+
+  @override
+  String get stepGoals => 'Goal Allocations & Savings';
+
+  @override
+  String get noGoalsAuto => 'No active goals for auto deduction.';
+
+  @override
+  String get stepExtraSavings => 'Extra Savings Boost (optional)';
+
+  @override
+  String get stepExtraSavingsDesc =>
+      'If you have extra surplus this month and want to save it, add it here to avoid spending it.';
+
+  @override
+  String get extraSavingsLabel => 'Extra Savings Amount';
+
+  @override
+  String get freeBalanceRemaining => 'Free Remaining Budget';
+
+  @override
+  String get suggestedDailyBudget => 'Suggested Daily Budget';
+
+  @override
+  String get confirmSalaryDistribution =>
+      'Confirm & Apply Salary Distribution 🚀';
+
+  @override
+  String get ritualSuccessTitle => '🎉 Distributed Successfully!';
+
+  @override
+  String get ritualSuccessDesc =>
+      'You have completed the salary day ritual successfully! Goal allocations distributed and automatic subscriptions marked as paid.';
+
+  @override
+  String get suggestedDailyBudgetLabel => 'Suggested Daily Budget:';
+
+  @override
+  String get backToHome => 'Back to Home';
+
+  @override
+  String get salaryRitualTriggerTitle => 'Monthly Salary Day Ritual';
+
+  @override
+  String get salaryRitualTriggerActive =>
+      'Salary Day is here! Did you receive your payout? Start distributing it to cover your installments and subscriptions automatically.';
+
+  @override
+  String salaryRitualTriggerUpcoming(Object day) {
+    return 'Next salary payout is due on day $day of the month. You can enter now to try the distribution ritual.';
+  }
+
+  @override
+  String get startDistributionButton => 'Start Distribution Now 🚀';
+
+  @override
+  String get goalTypeRent => 'Rent';
+
+  @override
+  String get goalTypeTravel => 'Travel';
+
+  @override
+  String get goalTypeTech => 'Tech';
+
+  @override
+  String get goalTypeEmergency => 'Emergency';
+
+  @override
+  String get goalTypeFamily => 'Family';
+
+  @override
+  String get goalTypeCustom => 'Custom';
+
+  @override
+  String get goalStatusActive => 'Active';
+
+  @override
+  String get goalStatusCompleted => 'Completed';
+
+  @override
+  String get goalStatusPaused => 'Paused';
+
+  @override
+  String get pleaseEnterSupplyName => 'Please enter supply name';
+
+  @override
+  String get pleaseEnterCost => 'Please enter cost';
+
+  @override
+  String renewalDateSelected(Object date) {
+    return 'Renewal date: $date';
+  }
+
+  @override
+  String get noIncomeDetailsAvailable =>
+      'No salary details are available. Please make sure you have added income sources first!';
+
+  @override
+  String dailyBudgetUnit(Object amount, Object egp) {
+    return '$amount $egp / daily';
+  }
+
+  @override
+  String goalAllocationExceedsIncome(Object egp, Object excess) {
+    return 'Alert: Goal allocations exceed available income by $excess $egp. Please adjust them to avoid a deficit.';
+  }
+
+  @override
+  String get allocatedSavingsGoals => 'Allocated Savings for Goals';
+
+  @override
+  String availableForGoalsLabel(Object amount, Object egp) {
+    return 'Available for Goals: $amount $egp';
+  }
+
+  @override
+  String percentageOfAvailableSurplus(Object percentage) {
+    return '$percentage% of available surplus';
+  }
+
+  @override
+  String get noActiveGoalsToRank => 'No active goals to prioritize';
+
+  @override
+  String get dragGoalsToReorder =>
+      'Drag goals to reorder priorities (1 = Highest priority):';
+
+  @override
+  String priorityStrengthScore(Object score) {
+    return 'Priority Strength: $score / 100';
+  }
+
+  @override
+  String priorityRank(Object rank) {
+    return 'Priority $rank';
+  }
+
+  @override
+  String get pleaseEnterGoalName => 'Please enter goal name';
+
+  @override
+  String get pleaseEnterTargetAmount => 'Please enter target amount';
+
+  @override
+  String get egpMonthly => 'EGP/month';
+
+  @override
+  String get pleaseEnterMonthlyAllocation => 'Please enter monthly allocation';
+
+  @override
+  String get goalIcon => 'Icon';
+
+  @override
+  String get goalColor => 'Color';
+
+  @override
+  String get thisColor => 'This color';
+
+  @override
+  String deadlineSelected(Object date) {
+    return 'Deadline: $date';
+  }
+
+  @override
+  String get goalNotFound => 'Goal not found';
+
+  @override
+  String get amountSavedSoFar => 'Amount Saved So Far';
+
+  @override
+  String outOfTotalTarget(Object egp, Object target) {
+    return 'Out of total target: $target $egp';
+  }
+
+  @override
+  String get egpPerMonth => 'EGP/month';
+
+  @override
+  String get remainingToGoal => 'Remaining to Goal';
+
+  @override
+  String get deductionMethod => 'Deduction Method';
+
+  @override
+  String get autoDeductAtSalary => 'Auto-deducted at salary payout';
+
+  @override
+  String get manualContribution => 'Manual contribution';
+
+  @override
+  String monthsRemainingVal(Object months) {
+    return '$months months';
+  }
+
+  @override
+  String get finalTargetDeadline => 'Final Target Deadline';
+
+  @override
+  String get currentGoalPriority => 'Current Goal Priority';
+
+  @override
+  String priorityVal(Object priority) {
+    return 'Priority $priority';
+  }
+
+  @override
+  String get addManualContribution => 'Add Manual Contribution';
+
+  @override
+  String get contributionHistory => 'Contribution & Savings History';
+
+  @override
+  String get noContributionsYet => 'No contributions deposited yet';
+
+  @override
+  String get sourceSalaryAuto => 'Auto salary deduction';
+
+  @override
+  String get sourceRollover => 'Budget surplus rollover';
+
+  @override
+  String get sourceManual => 'Manual contribution';
+
+  @override
+  String get manualContributionTitle => 'Manual Contribution';
+
+  @override
+  String get amountToSave => 'Amount to Save';
+
+  @override
+  String get amountExceedsRemaining => 'Amount exceeds remaining target';
+
+  @override
+  String get depositSavings => 'Deposit Savings';
+
+  @override
+  String get contributionSuccess => 'Contribution deposited successfully 🎉';
+
+  @override
+  String get accelerateGoal => 'Accelerate Goal ⚡';
+
+  @override
+  String get accelerateGoalTitle => 'Accelerate Saving Goal ⚡';
+
+  @override
+  String get accelerateGoalDesc =>
+      'When accelerating this goal, the system will deduct the required amount from lower-priority goal allocations (up to 20% per goal) and transfer them to this goal to reach it faster.';
+
+  @override
+  String get requiredMonthlyIncrease => 'Required Monthly Increase Amount';
+
+  @override
+  String get pleaseEnterIncreaseAmount => 'Please enter increase amount';
+
+  @override
+  String get activateAcceleration => 'Activate Acceleration';
+
+  @override
+  String get accelerationSuccess =>
+      'Goal acceleration activated and allocations redistributed successfully ⚡';
+
+  @override
+  String get deleteGoalTitle => 'Delete Goal';
+
+  @override
+  String deleteGoalConfirm(Object name) {
+    return 'Are you sure you want to permanently delete the goal \"$name\" and its contribution history?';
+  }
+
+  @override
+  String get confirmDelete => 'Confirm Delete';
+
+  @override
+  String get deleteGoalSuccess => 'Goal deleted successfully';
+
+  @override
+  String expectedDuration(Object months) {
+    return 'Expected: $months months';
+  }
 }

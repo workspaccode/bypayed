@@ -403,4 +403,484 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get comingSoon => 'قريباً';
+
+  @override
+  String get savingGoals => 'أهداف الادخار';
+
+  @override
+  String get savingGoalsTitle => 'أهداف الادخار والخطط';
+
+  @override
+  String get goalHighlight => 'الهدف الأبرز';
+
+  @override
+  String get totalProgress => 'متوسط الإنجاز الكلي';
+
+  @override
+  String get overallocationAlert =>
+      'تنبيه: مخصصات الأهداف تتجاوز الدخل المتاح!';
+
+  @override
+  String get goalsTab => 'الصناديق';
+
+  @override
+  String get priorityTab => 'مصفوفة الأولويات';
+
+  @override
+  String get addGoal => 'إضافة هدف ادخار';
+
+  @override
+  String get editGoal => 'تعديل هدف ادخار';
+
+  @override
+  String get goalType => 'نوع الهدف';
+
+  @override
+  String get goalName => 'اسم الهدف';
+
+  @override
+  String get goalNameHint => 'مثال: دفعة الشقة، رحلة الصيف';
+
+  @override
+  String get targetAmount => 'المبلغ المستهدف';
+
+  @override
+  String get monthlyAllocation => 'التخصيص الشهري من الراتب';
+
+  @override
+  String get autoDeduct => 'خصم تلقائي من الراتب';
+
+  @override
+  String get autoDeductHint => 'يُخصم عند توزيع الراتب تلقائياً';
+
+  @override
+  String get deadlineOptional => 'تاريخ الانتهاء المستهدف (اختياري)';
+
+  @override
+  String get deadlineSet => 'تاريخ الاستحقاق';
+
+  @override
+  String get saveGoal => 'حفظ هدف الادخار';
+
+  @override
+  String get priorityLabel => 'أولوية';
+
+  @override
+  String get priorityStrength => 'قوة الأولوية';
+
+  @override
+  String get monthsRemaining => 'المدة المتوقعة';
+
+  @override
+  String get monthsUnit => 'أشهر';
+
+  @override
+  String get noGoalsYet => 'لا توجد أهداف ادخار حتى الآن';
+
+  @override
+  String get goalsEmptyHint =>
+      'حدد أهدافك (شراء سيارة، رحلة، استثمار) لمتابعة تقدم ادخارك';
+
+  @override
+  String get createGoal => 'إنشاء هدف جديد';
+
+  @override
+  String get goalDetail => 'تفاصيل الهدف';
+
+  @override
+  String get suppliesTitle => 'المستلزمات والاشتراكات';
+
+  @override
+  String get personal => 'شخصي';
+
+  @override
+  String get work => 'عملي';
+
+  @override
+  String get homeCategory => 'منزلي';
+
+  @override
+  String get autoDeductFixed => 'إجمالي الخصم التلقائي للمستلزمات';
+
+  @override
+  String get autoDeductLabel => 'خصم تلقائي';
+
+  @override
+  String get autoDeductSupplyHint => 'يُخصم كبند أساسي من الدخل في يوم الراتب';
+
+  @override
+  String get linkedGoal => 'مرتبط بـ';
+
+  @override
+  String get nextRenewal => 'التالي';
+
+  @override
+  String get payOrRenew => 'دفع / تجديد';
+
+  @override
+  String get noSupplies => 'لا توجد مستلزمات في هذا التصنيف';
+
+  @override
+  String get deleteSupply => 'حذف المستلزم';
+
+  @override
+  String get deleteSupplyConfirm =>
+      'هل أنت متأكد من رغبتك في حذف المستلزم؟ ستقوم بإلغاء التذكيرات الخاصة به.';
+
+  @override
+  String get addSupply => 'إضافة مستلزم جديد';
+
+  @override
+  String get supplyName => 'اسم المستلزم أو الاشتراك';
+
+  @override
+  String get supplyNameHint => 'مثال: اشتراك نتفليكس، فاتورة الكهرباء';
+
+  @override
+  String get costLabel => 'التكلفة / القيمة';
+
+  @override
+  String get recurrenceLabel => 'التكرارية';
+
+  @override
+  String get monthly => 'شهري';
+
+  @override
+  String get quarterly => 'ربع سنوي';
+
+  @override
+  String get yearly => 'سنوي';
+
+  @override
+  String get oneTime => 'مرة واحدة';
+
+  @override
+  String get nextDueDate => 'تاريخ التجديد أو السداد القادم';
+
+  @override
+  String get linkGoalOptional => 'ربط بهدف ادخار (اختياري)';
+
+  @override
+  String get noLink => 'بدون ربط';
+
+  @override
+  String get notesOptional => 'ملاحظات إضافية';
+
+  @override
+  String get notesHint => 'تفاصيل الدفع، أرقام الاشتراك...';
+
+  @override
+  String get saveSupply => 'حفظ المستلزم';
+
+  @override
+  String get markPaidSuccess => 'تم تسجيل دفع وتجديد المستلزم بنجاح!';
+
+  @override
+  String get salaryRitual => 'طقس يوم الراتب 🎯';
+
+  @override
+  String get salaryRitualHeader => 'طقس يوم الراتب الشهري';
+
+  @override
+  String get salaryRitualSubtitle =>
+      'قم بتأكيد بنود التوزيع لتحديث الصناديق والمستلزمات تلقائياً.';
+
+  @override
+  String get salaryRitualIntro => 'تنظيم الراتب الشهري';
+
+  @override
+  String get stepTotalIncome => 'إجمالي الدخل الشهري';
+
+  @override
+  String get stepTotalIncomeDesc => 'مجموع كل مصادر الدخل النشطة والرواتب.';
+
+  @override
+  String get stepDebts => 'الأقساط والالتزامات الإلزامية';
+
+  @override
+  String get noDebts => 'لا توجد أقساط نشطة حالياً.';
+
+  @override
+  String get stepSupplies => 'المستلزمات الثابتة والاشتراكات';
+
+  @override
+  String get noSuppliesAuto => 'لا توجد اشتراكات مخصومة تلقائياً.';
+
+  @override
+  String get stepGoals => 'مخصصات الصناديق وأهداف الادخار';
+
+  @override
+  String get noGoalsAuto => 'لا توجد أهداف نشطة للخصم التلقائي.';
+
+  @override
+  String get stepExtraSavings => 'ادخار إضافي استثنائي (اختياري)';
+
+  @override
+  String get stepExtraSavingsDesc =>
+      'إذا كان لديك فائض زائد هذا الشهر وتريد ادخاره، أضفه هنا لتجنب صرفه.';
+
+  @override
+  String get extraSavingsLabel => 'مبلغ الادخار الإضافي';
+
+  @override
+  String get freeBalanceRemaining => 'الميزانية الحرة المتبقية';
+
+  @override
+  String get suggestedDailyBudget => 'المصروف اليومي المقترح المتبقي';
+
+  @override
+  String get confirmSalaryDistribution => 'تأكيد وتطبيق توزيع الراتب 🚀';
+
+  @override
+  String get ritualSuccessTitle => '🎉 تم التوزيع بنجاح!';
+
+  @override
+  String get ritualSuccessDesc =>
+      'لقد قمت بإتمام طقس يوم الراتب بنجاح! تم توزيع مخصصات الأهداف ودفع الاشتراكات التلقائية.';
+
+  @override
+  String get suggestedDailyBudgetLabel => 'المصروف اليومي المقترح:';
+
+  @override
+  String get backToHome => 'العودة للرئيسية';
+
+  @override
+  String get salaryRitualTriggerTitle => 'طقس يوم الراتب الشهري';
+
+  @override
+  String get salaryRitualTriggerActive =>
+      'حان وقت توزيع الراتب! استلمت الراتب؟ ابدأ تقسيم الراتب وتغطية أقساطك واشتراكاتك تلقائياً.';
+
+  @override
+  String salaryRitualTriggerUpcoming(Object day) {
+    return 'موعد استلام الراتب القادم هو يوم $day من الشهر. يمكنك الدخول الآن لتجربة طقس تقسيم الراتب.';
+  }
+
+  @override
+  String get startDistributionButton => 'ابدأ التوزيع الآن 🚀';
+
+  @override
+  String get goalTypeRent => 'إيجار';
+
+  @override
+  String get goalTypeTravel => 'سفر';
+
+  @override
+  String get goalTypeTech => 'تقنية';
+
+  @override
+  String get goalTypeEmergency => 'طوارئ';
+
+  @override
+  String get goalTypeFamily => 'عائلة';
+
+  @override
+  String get goalTypeCustom => 'مخصص';
+
+  @override
+  String get goalStatusActive => 'نشط';
+
+  @override
+  String get goalStatusCompleted => 'مكتمل';
+
+  @override
+  String get goalStatusPaused => 'موقوف مؤقتاً';
+
+  @override
+  String get pleaseEnterSupplyName => 'يرجى إدخال اسم المستلزم';
+
+  @override
+  String get pleaseEnterCost => 'يرجى إدخال التكلفة';
+
+  @override
+  String renewalDateSelected(Object date) {
+    return 'تاريخ التجديد: $date';
+  }
+
+  @override
+  String get noIncomeDetailsAvailable =>
+      'لا تتوفر تفاصيل للراتب حالياً. تأكد من إدخال مصادر دخل أولاً!';
+
+  @override
+  String dailyBudgetUnit(Object amount, Object egp) {
+    return '$amount $egp / يومياً';
+  }
+
+  @override
+  String goalAllocationExceedsIncome(Object egp, Object excess) {
+    return 'تنبيه: مخصصات الأهداف تتجاوز الدخل المتاح بـ $excess $egp. يرجى تعديل النسب تجنباً للعجز.';
+  }
+
+  @override
+  String get allocatedSavingsGoals => 'الادخار المخصص للأهداف';
+
+  @override
+  String availableForGoalsLabel(Object amount, Object egp) {
+    return 'المتاح للأهداف: $amount $egp';
+  }
+
+  @override
+  String percentageOfAvailableSurplus(Object percentage) {
+    return '$percentage٪ من الفائض المتاح';
+  }
+
+  @override
+  String get noActiveGoalsToRank => 'لا توجد أهداف نشطة لترتيبها';
+
+  @override
+  String get dragGoalsToReorder =>
+      'اسحب الأهداف لإعادة ترتيب الأولويات (1 = الأعلى أولوية):';
+
+  @override
+  String priorityStrengthScore(Object score) {
+    return 'قوة الأولوية: $score / 100';
+  }
+
+  @override
+  String priorityRank(Object rank) {
+    return 'أولوية $rank';
+  }
+
+  @override
+  String get pleaseEnterGoalName => 'يرجى إدخال اسم الهدف';
+
+  @override
+  String get pleaseEnterTargetAmount => 'يرجى إدخال المبلغ المستهدف';
+
+  @override
+  String get egpMonthly => 'ج.م/شهرياً';
+
+  @override
+  String get pleaseEnterMonthlyAllocation => 'يرجى إدخال مبلغ التخصيص الشهري';
+
+  @override
+  String get goalIcon => 'الأيقونة';
+
+  @override
+  String get goalColor => 'اللون المميز';
+
+  @override
+  String get thisColor => 'هذا اللون';
+
+  @override
+  String deadlineSelected(Object date) {
+    return 'تاريخ الاستحقاق: $date';
+  }
+
+  @override
+  String get goalNotFound => 'هذا الهدف غير موجود';
+
+  @override
+  String get amountSavedSoFar => 'المبلغ المجمع حالياً';
+
+  @override
+  String outOfTotalTarget(Object egp, Object target) {
+    return 'من المستهدف الكلي: $target $egp';
+  }
+
+  @override
+  String get egpPerMonth => 'ج.م/شهر';
+
+  @override
+  String get remainingToGoal => 'متبقي للوصول للهدف';
+
+  @override
+  String get deductionMethod => 'طريقة الخصم والاستقطاع';
+
+  @override
+  String get autoDeductAtSalary => 'توزيع تلقائي عند استلام الراتب';
+
+  @override
+  String get manualContribution => 'مساهمة يدوية';
+
+  @override
+  String monthsRemainingVal(Object months) {
+    return '$months أشهر';
+  }
+
+  @override
+  String get finalTargetDeadline => 'تاريخ الاستحقاق النهائي';
+
+  @override
+  String get currentGoalPriority => 'أولوية الهدف الحالية';
+
+  @override
+  String priorityVal(Object priority) {
+    return 'أولوية $priority';
+  }
+
+  @override
+  String get addManualContribution => 'إضافة مساهمة يدوية';
+
+  @override
+  String get contributionHistory => 'سجل المساهمات والادخار';
+
+  @override
+  String get noContributionsYet => 'لم يتم إيداع أي مدخرات بعد';
+
+  @override
+  String get sourceSalaryAuto => 'استقطاع تلقائي من الراتب';
+
+  @override
+  String get sourceRollover => 'ترحيل فائض ميزانية';
+
+  @override
+  String get sourceManual => 'مساهمة يدوية';
+
+  @override
+  String get manualContributionTitle => 'مساهمة يدوية';
+
+  @override
+  String get amountToSave => 'المبلغ المراد ادخاره';
+
+  @override
+  String get amountExceedsRemaining => 'المبلغ يتجاوز المتبقي للوصول للهدف';
+
+  @override
+  String get depositSavings => 'إيداع المدخرات';
+
+  @override
+  String get contributionSuccess => 'تم إيداع مساهمتك بنجاح 🎉';
+
+  @override
+  String get accelerateGoal => 'تسريع الهدف ⚡';
+
+  @override
+  String get accelerateGoalTitle => 'تسريع هدف الادخار ⚡';
+
+  @override
+  String get accelerateGoalDesc =>
+      'عند تسريع هذا الهدف، سيقوم النظام باستقطاع المبلغ المطلوب من مخصصات الأهداف ذات الأولوية الأقل (بحد أقصى 20٪ لكل هدف) وتحويلها إلى هذا الهدف لتصل إليه أسرع.';
+
+  @override
+  String get requiredMonthlyIncrease => 'قيمة الزيادة الشهرية المطلوبة';
+
+  @override
+  String get pleaseEnterIncreaseAmount => 'يرجى إدخال مبلغ الزيادة';
+
+  @override
+  String get activateAcceleration => 'تفعيل التسريع';
+
+  @override
+  String get accelerationSuccess =>
+      'تم تفعيل تسريع الهدف وإعادة توزيع المخصصات بنجاح ⚡';
+
+  @override
+  String get deleteGoalTitle => 'حذف الهدف';
+
+  @override
+  String deleteGoalConfirm(Object name) {
+    return 'هل أنت متأكد من حذف هدف \"$name\" نهائياً وحذف سجل المساهمات التابع له؟';
+  }
+
+  @override
+  String get confirmDelete => 'تأكيد الحذف';
+
+  @override
+  String get deleteGoalSuccess => 'تم حذف الهدف بنجاح';
+
+  @override
+  String expectedDuration(Object months) {
+    return 'المدة المتوقعة: $months أشهر';
+  }
 }

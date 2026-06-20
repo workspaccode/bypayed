@@ -5,7 +5,11 @@ import 'package:bypayed/core/theme/app_text_styles.dart';
 import 'package:bypayed/features/expenses/domain/entities/transaction_entity.dart';
 import 'package:bypayed/features/expenses/presentation/cubit/transaction_cubit.dart';
 import 'package:bypayed/features/expenses/presentation/cubit/transaction_state.dart';
+import 'package:bypayed/features/goals/presentation/cubit/goals_cubit.dart';
+import 'package:bypayed/features/goals/presentation/cubit/goals_state.dart';
 import 'package:bypayed/features/home/presentation/widgets/balance_card.dart';
+import 'package:bypayed/features/home/presentation/widgets/goals_progress_card.dart';
+import 'package:bypayed/features/home/presentation/widgets/salary_ritual_trigger_card.dart';
 import 'package:bypayed/features/home/presentation/widgets/home_header.dart';
 import 'package:bypayed/features/home/presentation/widgets/quick_actions_row.dart';
 import 'package:bypayed/features/home/presentation/widgets/transaction_list.dart';
@@ -17,8 +21,13 @@ import 'package:intl/intl.dart';
 
 class HomePage extends StatelessWidget {
   final VoidCallback? onNavigateToTransactions;
+  final VoidCallback? onNavigateToGoals;
 
-  const HomePage({super.key, this.onNavigateToTransactions});
+  const HomePage({
+    super.key,
+    this.onNavigateToTransactions,
+    this.onNavigateToGoals,
+  });
 
   static String _formatAmount(double amount) {
     return NumberFormat('#,##0.##', 'ar').format(amount);
@@ -122,6 +131,33 @@ class HomePage extends StatelessWidget {
                       context.push(
                         AppRoutes.addTransaction,
                         extra: {'isExpense': true},
+                      );
+                    },
+                  ),
+                ),
+                SliverToBoxAdapter(child: SizedBox(height: AppSpacing.space6)),
+                // SalaryRitualTriggerCard
+                const SliverToBoxAdapter(
+                  child: SalaryRitualTriggerCard(),
+                ),
+                SliverToBoxAdapter(child: SizedBox(height: AppSpacing.space6)),
+                // GoalsProgressCard
+                SliverToBoxAdapter(
+                  child: BlocBuilder<GoalsCubit, GoalsState>(
+                    builder: (context, state) {
+                      final topGoal = state.goals.isNotEmpty ? state.goals.first : null;
+                      final totalProgress = state.goals.isEmpty
+                          ? 0.0
+                          : state.goals.fold<double>(0.0, (sum, g) => sum + g.progressPercentage) / state.goals.length;
+                      return GoalsProgressCard(
+                        topGoal: topGoal,
+                        totalProgress: totalProgress,
+                        isOverAllocated: state.isOverAllocated,
+                        onTap: () {
+                          if (onNavigateToGoals != null) {
+                            onNavigateToGoals!();
+                          }
+                        },
                       );
                     },
                   ),

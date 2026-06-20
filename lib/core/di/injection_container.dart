@@ -22,6 +22,18 @@ import 'package:bypayed/features/budget/data/datasources/local/budget_local_data
 import 'package:bypayed/features/budget/data/repositories/budget_repository_impl.dart';
 import 'package:bypayed/features/budget/domain/repositories/budget_repository.dart';
 import 'package:bypayed/features/budget/presentation/cubit/budget_cubit.dart';
+import 'package:bypayed/features/goals/data/datasources/local/goal_local_datasource.dart';
+import 'package:bypayed/features/goals/data/datasources/local/goal_local_datasource_impl.dart';
+import 'package:bypayed/features/goals/data/repositories/goal_repository_impl.dart';
+import 'package:bypayed/features/goals/domain/repositories/goal_repository.dart';
+import 'package:bypayed/features/goals/presentation/cubit/goals_cubit.dart';
+import 'package:bypayed/features/supplies/data/datasources/local/supply_local_datasource.dart';
+import 'package:bypayed/features/supplies/data/datasources/local/supply_local_datasource_impl.dart';
+import 'package:bypayed/features/supplies/data/repositories/supply_repository_impl.dart';
+import 'package:bypayed/features/supplies/domain/repositories/supply_repository.dart';
+import 'package:bypayed/features/supplies/presentation/cubit/supplies_cubit.dart';
+import 'package:bypayed/features/salary_ritual/domain/services/salary_distribution_service.dart';
+import 'package:bypayed/features/salary_ritual/presentation/cubit/salary_ritual_cubit.dart';
 import 'package:bypayed/features/income/data/datasources/local/income_local_datasource.dart';
 import 'package:bypayed/features/income/data/datasources/local/income_local_datasource_impl.dart';
 import 'package:bypayed/features/income/data/repositories/income_repository_impl.dart';
@@ -131,5 +143,62 @@ Future<void> init() async {
   // Cubit
   sl.registerLazySingleton(
     () => BudgetCubit(sl<BudgetRepository>(), sl<NotificationService>()),
+  );
+
+  // ════════════════════════════════════════════
+  // ── Goals ──
+  // ════════════════════════════════════════════
+
+  // DataSource
+  sl.registerLazySingleton<GoalLocalDatasource>(
+    () => GoalLocalDatasourceImpl(sl()),
+  );
+
+  // Repository
+  sl.registerLazySingleton<GoalRepository>(
+    () => GoalRepositoryImpl(sl()),
+  );
+
+  // Cubit
+  sl.registerLazySingleton(
+    () => GoalsCubit(
+      sl<GoalRepository>(),
+      sl<IncomeRepository>(),
+      sl<DebtRepository>(),
+    ),
+  );
+
+  // ════════════════════════════════════════════
+  // ── Supplies ──
+  // ════════════════════════════════════════════
+
+  // DataSource
+  sl.registerLazySingleton<SupplyLocalDatasource>(
+    () => SupplyLocalDatasourceImpl(sl()),
+  );
+
+  // Repository
+  sl.registerLazySingleton<SupplyRepository>(
+    () => SupplyRepositoryImpl(sl(), sl()),
+  );
+
+  // Cubit
+  sl.registerLazySingleton(() => SuppliesCubit(sl()));
+
+  // ════════════════════════════════════════════
+  // ── Salary Day Ritual ──
+  // ════════════════════════════════════════════
+
+  sl.registerLazySingleton(() => SalaryDistributionService());
+
+  sl.registerLazySingleton(
+    () => SalaryRitualCubit(
+      sl(),
+      sl(),
+      sl(),
+      sl(),
+      sl(),
+      sl(),
+    ),
   );
 }

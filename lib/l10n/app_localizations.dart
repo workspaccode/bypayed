@@ -883,6 +883,888 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Coming Soon'**
   String get comingSoon;
+
+  /// No description provided for @savingGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving Goals'**
+  String get savingGoals;
+
+  /// No description provided for @savingGoalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving Goals & Plans'**
+  String get savingGoalsTitle;
+
+  /// No description provided for @goalHighlight.
+  ///
+  /// In en, this message translates to:
+  /// **'Top Goal'**
+  String get goalHighlight;
+
+  /// No description provided for @totalProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall Progress'**
+  String get totalProgress;
+
+  /// No description provided for @overallocationAlert.
+  ///
+  /// In en, this message translates to:
+  /// **'Alert: Goal allocations exceed available income!'**
+  String get overallocationAlert;
+
+  /// No description provided for @goalsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Buckets'**
+  String get goalsTab;
+
+  /// No description provided for @priorityTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority Matrix'**
+  String get priorityTab;
+
+  /// No description provided for @addGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Saving Goal'**
+  String get addGoal;
+
+  /// No description provided for @editGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Saving Goal'**
+  String get editGoal;
+
+  /// No description provided for @goalType.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal Type'**
+  String get goalType;
+
+  /// No description provided for @goalName.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal Name'**
+  String get goalName;
+
+  /// No description provided for @goalNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g., House deposit, Summer trip'**
+  String get goalNameHint;
+
+  /// No description provided for @targetAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Target Amount'**
+  String get targetAmount;
+
+  /// No description provided for @monthlyAllocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Allocation'**
+  String get monthlyAllocation;
+
+  /// No description provided for @autoDeduct.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto Deduct from Salary'**
+  String get autoDeduct;
+
+  /// No description provided for @autoDeductHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Deducted automatically during salary distribution'**
+  String get autoDeductHint;
+
+  /// No description provided for @deadlineOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Target deadline (optional)'**
+  String get deadlineOptional;
+
+  /// No description provided for @deadlineSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline'**
+  String get deadlineSet;
+
+  /// No description provided for @saveGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Saving Goal'**
+  String get saveGoal;
+
+  /// No description provided for @priorityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority'**
+  String get priorityLabel;
+
+  /// No description provided for @priorityStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority Strength'**
+  String get priorityStrength;
+
+  /// No description provided for @monthsRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Expected duration'**
+  String get monthsRemaining;
+
+  /// No description provided for @monthsUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'months'**
+  String get monthsUnit;
+
+  /// No description provided for @noGoalsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No saving goals yet'**
+  String get noGoalsYet;
+
+  /// No description provided for @goalsEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your goals (buy a car, trip, investment) to track your savings'**
+  String get goalsEmptyHint;
+
+  /// No description provided for @createGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Create New Goal'**
+  String get createGoal;
+
+  /// No description provided for @goalDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal Details'**
+  String get goalDetail;
+
+  /// No description provided for @suppliesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplies & Subscriptions'**
+  String get suppliesTitle;
+
+  /// No description provided for @personal.
+  ///
+  /// In en, this message translates to:
+  /// **'Personal'**
+  String get personal;
+
+  /// No description provided for @work.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get work;
+
+  /// No description provided for @homeCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get homeCategory;
+
+  /// No description provided for @autoDeductFixed.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Auto-Deducted Supplies'**
+  String get autoDeductFixed;
+
+  /// No description provided for @autoDeductLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto Deduct'**
+  String get autoDeductLabel;
+
+  /// No description provided for @autoDeductSupplyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Deducted as a main expense in Salary Day'**
+  String get autoDeductSupplyHint;
+
+  /// No description provided for @linkedGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Linked to'**
+  String get linkedGoal;
+
+  /// No description provided for @nextRenewal.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get nextRenewal;
+
+  /// No description provided for @payOrRenew.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay / Renew'**
+  String get payOrRenew;
+
+  /// No description provided for @noSupplies.
+  ///
+  /// In en, this message translates to:
+  /// **'No supplies in this category'**
+  String get noSupplies;
+
+  /// No description provided for @deleteSupply.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Supply'**
+  String get deleteSupply;
+
+  /// No description provided for @deleteSupplyConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this supply? This will cancel its reminders.'**
+  String get deleteSupplyConfirm;
+
+  /// No description provided for @addSupply.
+  ///
+  /// In en, this message translates to:
+  /// **'Add New Supply'**
+  String get addSupply;
+
+  /// No description provided for @supplyName.
+  ///
+  /// In en, this message translates to:
+  /// **'Supply or Subscription Name'**
+  String get supplyName;
+
+  /// No description provided for @supplyNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g., Netflix subscription, electricity bill'**
+  String get supplyNameHint;
+
+  /// No description provided for @costLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost / Value'**
+  String get costLabel;
+
+  /// No description provided for @recurrenceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Recurrence'**
+  String get recurrenceLabel;
+
+  /// No description provided for @monthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get monthly;
+
+  /// No description provided for @quarterly.
+  ///
+  /// In en, this message translates to:
+  /// **'Quarterly'**
+  String get quarterly;
+
+  /// No description provided for @yearly.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly'**
+  String get yearly;
+
+  /// No description provided for @oneTime.
+  ///
+  /// In en, this message translates to:
+  /// **'One-time'**
+  String get oneTime;
+
+  /// No description provided for @nextDueDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Next Renewal or Due Date'**
+  String get nextDueDate;
+
+  /// No description provided for @linkGoalOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Link to a savings goal (optional)'**
+  String get linkGoalOptional;
+
+  /// No description provided for @noLink.
+  ///
+  /// In en, this message translates to:
+  /// **'No Link'**
+  String get noLink;
+
+  /// No description provided for @notesOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Additional notes'**
+  String get notesOptional;
+
+  /// No description provided for @notesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment details, subscription numbers...'**
+  String get notesHint;
+
+  /// No description provided for @saveSupply.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Supply'**
+  String get saveSupply;
+
+  /// No description provided for @markPaidSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Supply renewal recorded successfully!'**
+  String get markPaidSuccess;
+
+  /// No description provided for @salaryRitual.
+  ///
+  /// In en, this message translates to:
+  /// **'Salary Day Ritual 🎯'**
+  String get salaryRitual;
+
+  /// No description provided for @salaryRitualHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Salary Day Ritual'**
+  String get salaryRitualHeader;
+
+  /// No description provided for @salaryRitualSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm the distribution items to automatically update buckets and supplies.'**
+  String get salaryRitualSubtitle;
+
+  /// No description provided for @salaryRitualIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Salary Monthly Organization'**
+  String get salaryRitualIntro;
+
+  /// No description provided for @stepTotalIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Monthly Income'**
+  String get stepTotalIncome;
+
+  /// No description provided for @stepTotalIncomeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Total of all active income sources and salaries.'**
+  String get stepTotalIncomeDesc;
+
+  /// No description provided for @stepDebts.
+  ///
+  /// In en, this message translates to:
+  /// **'Mandatory Installments & Debts'**
+  String get stepDebts;
+
+  /// No description provided for @noDebts.
+  ///
+  /// In en, this message translates to:
+  /// **'No active installments currently.'**
+  String get noDebts;
+
+  /// No description provided for @stepSupplies.
+  ///
+  /// In en, this message translates to:
+  /// **'Fixed Supplies & Subscriptions'**
+  String get stepSupplies;
+
+  /// No description provided for @noSuppliesAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'No automatically deducted subscriptions.'**
+  String get noSuppliesAuto;
+
+  /// No description provided for @stepGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal Allocations & Savings'**
+  String get stepGoals;
+
+  /// No description provided for @noGoalsAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'No active goals for auto deduction.'**
+  String get noGoalsAuto;
+
+  /// No description provided for @stepExtraSavings.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra Savings Boost (optional)'**
+  String get stepExtraSavings;
+
+  /// No description provided for @stepExtraSavingsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'If you have extra surplus this month and want to save it, add it here to avoid spending it.'**
+  String get stepExtraSavingsDesc;
+
+  /// No description provided for @extraSavingsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra Savings Amount'**
+  String get extraSavingsLabel;
+
+  /// No description provided for @freeBalanceRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Free Remaining Budget'**
+  String get freeBalanceRemaining;
+
+  /// No description provided for @suggestedDailyBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested Daily Budget'**
+  String get suggestedDailyBudget;
+
+  /// No description provided for @confirmSalaryDistribution.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm & Apply Salary Distribution 🚀'**
+  String get confirmSalaryDistribution;
+
+  /// No description provided for @ritualSuccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'🎉 Distributed Successfully!'**
+  String get ritualSuccessTitle;
+
+  /// No description provided for @ritualSuccessDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'You have completed the salary day ritual successfully! Goal allocations distributed and automatic subscriptions marked as paid.'**
+  String get ritualSuccessDesc;
+
+  /// No description provided for @suggestedDailyBudgetLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested Daily Budget:'**
+  String get suggestedDailyBudgetLabel;
+
+  /// No description provided for @backToHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Home'**
+  String get backToHome;
+
+  /// No description provided for @salaryRitualTriggerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Salary Day Ritual'**
+  String get salaryRitualTriggerTitle;
+
+  /// No description provided for @salaryRitualTriggerActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Salary Day is here! Did you receive your payout? Start distributing it to cover your installments and subscriptions automatically.'**
+  String get salaryRitualTriggerActive;
+
+  /// No description provided for @salaryRitualTriggerUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Next salary payout is due on day {day} of the month. You can enter now to try the distribution ritual.'**
+  String salaryRitualTriggerUpcoming(Object day);
+
+  /// No description provided for @startDistributionButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Start Distribution Now 🚀'**
+  String get startDistributionButton;
+
+  /// No description provided for @goalTypeRent.
+  ///
+  /// In en, this message translates to:
+  /// **'Rent'**
+  String get goalTypeRent;
+
+  /// No description provided for @goalTypeTravel.
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get goalTypeTravel;
+
+  /// No description provided for @goalTypeTech.
+  ///
+  /// In en, this message translates to:
+  /// **'Tech'**
+  String get goalTypeTech;
+
+  /// No description provided for @goalTypeEmergency.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency'**
+  String get goalTypeEmergency;
+
+  /// No description provided for @goalTypeFamily.
+  ///
+  /// In en, this message translates to:
+  /// **'Family'**
+  String get goalTypeFamily;
+
+  /// No description provided for @goalTypeCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get goalTypeCustom;
+
+  /// No description provided for @goalStatusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get goalStatusActive;
+
+  /// No description provided for @goalStatusCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get goalStatusCompleted;
+
+  /// No description provided for @goalStatusPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get goalStatusPaused;
+
+  /// No description provided for @pleaseEnterSupplyName.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter supply name'**
+  String get pleaseEnterSupplyName;
+
+  /// No description provided for @pleaseEnterCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter cost'**
+  String get pleaseEnterCost;
+
+  /// No description provided for @renewalDateSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'Renewal date: {date}'**
+  String renewalDateSelected(Object date);
+
+  /// No description provided for @noIncomeDetailsAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No salary details are available. Please make sure you have added income sources first!'**
+  String get noIncomeDetailsAvailable;
+
+  /// No description provided for @dailyBudgetUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} {egp} / daily'**
+  String dailyBudgetUnit(Object amount, Object egp);
+
+  /// No description provided for @goalAllocationExceedsIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Alert: Goal allocations exceed available income by {excess} {egp}. Please adjust them to avoid a deficit.'**
+  String goalAllocationExceedsIncome(Object egp, Object excess);
+
+  /// No description provided for @allocatedSavingsGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Allocated Savings for Goals'**
+  String get allocatedSavingsGoals;
+
+  /// No description provided for @availableForGoalsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Available for Goals: {amount} {egp}'**
+  String availableForGoalsLabel(Object amount, Object egp);
+
+  /// No description provided for @percentageOfAvailableSurplus.
+  ///
+  /// In en, this message translates to:
+  /// **'{percentage}% of available surplus'**
+  String percentageOfAvailableSurplus(Object percentage);
+
+  /// No description provided for @noActiveGoalsToRank.
+  ///
+  /// In en, this message translates to:
+  /// **'No active goals to prioritize'**
+  String get noActiveGoalsToRank;
+
+  /// No description provided for @dragGoalsToReorder.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag goals to reorder priorities (1 = Highest priority):'**
+  String get dragGoalsToReorder;
+
+  /// No description provided for @priorityStrengthScore.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority Strength: {score} / 100'**
+  String priorityStrengthScore(Object score);
+
+  /// No description provided for @priorityRank.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority {rank}'**
+  String priorityRank(Object rank);
+
+  /// No description provided for @pleaseEnterGoalName.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter goal name'**
+  String get pleaseEnterGoalName;
+
+  /// No description provided for @pleaseEnterTargetAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter target amount'**
+  String get pleaseEnterTargetAmount;
+
+  /// No description provided for @egpMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'EGP/month'**
+  String get egpMonthly;
+
+  /// No description provided for @pleaseEnterMonthlyAllocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter monthly allocation'**
+  String get pleaseEnterMonthlyAllocation;
+
+  /// No description provided for @goalIcon.
+  ///
+  /// In en, this message translates to:
+  /// **'Icon'**
+  String get goalIcon;
+
+  /// No description provided for @goalColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Color'**
+  String get goalColor;
+
+  /// No description provided for @thisColor.
+  ///
+  /// In en, this message translates to:
+  /// **'This color'**
+  String get thisColor;
+
+  /// No description provided for @deadlineSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline: {date}'**
+  String deadlineSelected(Object date);
+
+  /// No description provided for @goalNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal not found'**
+  String get goalNotFound;
+
+  /// No description provided for @amountSavedSoFar.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount Saved So Far'**
+  String get amountSavedSoFar;
+
+  /// No description provided for @outOfTotalTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of total target: {target} {egp}'**
+  String outOfTotalTarget(Object egp, Object target);
+
+  /// No description provided for @egpPerMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'EGP/month'**
+  String get egpPerMonth;
+
+  /// No description provided for @remainingToGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining to Goal'**
+  String get remainingToGoal;
+
+  /// No description provided for @deductionMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Deduction Method'**
+  String get deductionMethod;
+
+  /// No description provided for @autoDeductAtSalary.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-deducted at salary payout'**
+  String get autoDeductAtSalary;
+
+  /// No description provided for @manualContribution.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual contribution'**
+  String get manualContribution;
+
+  /// No description provided for @monthsRemainingVal.
+  ///
+  /// In en, this message translates to:
+  /// **'{months} months'**
+  String monthsRemainingVal(Object months);
+
+  /// No description provided for @finalTargetDeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Final Target Deadline'**
+  String get finalTargetDeadline;
+
+  /// No description provided for @currentGoalPriority.
+  ///
+  /// In en, this message translates to:
+  /// **'Current Goal Priority'**
+  String get currentGoalPriority;
+
+  /// No description provided for @priorityVal.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority {priority}'**
+  String priorityVal(Object priority);
+
+  /// No description provided for @addManualContribution.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Manual Contribution'**
+  String get addManualContribution;
+
+  /// No description provided for @contributionHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Contribution & Savings History'**
+  String get contributionHistory;
+
+  /// No description provided for @noContributionsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No contributions deposited yet'**
+  String get noContributionsYet;
+
+  /// No description provided for @sourceSalaryAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto salary deduction'**
+  String get sourceSalaryAuto;
+
+  /// No description provided for @sourceRollover.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget surplus rollover'**
+  String get sourceRollover;
+
+  /// No description provided for @sourceManual.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual contribution'**
+  String get sourceManual;
+
+  /// No description provided for @manualContributionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual Contribution'**
+  String get manualContributionTitle;
+
+  /// No description provided for @amountToSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount to Save'**
+  String get amountToSave;
+
+  /// No description provided for @amountExceedsRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount exceeds remaining target'**
+  String get amountExceedsRemaining;
+
+  /// No description provided for @depositSavings.
+  ///
+  /// In en, this message translates to:
+  /// **'Deposit Savings'**
+  String get depositSavings;
+
+  /// No description provided for @contributionSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Contribution deposited successfully 🎉'**
+  String get contributionSuccess;
+
+  /// No description provided for @accelerateGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Accelerate Goal ⚡'**
+  String get accelerateGoal;
+
+  /// No description provided for @accelerateGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Accelerate Saving Goal ⚡'**
+  String get accelerateGoalTitle;
+
+  /// No description provided for @accelerateGoalDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'When accelerating this goal, the system will deduct the required amount from lower-priority goal allocations (up to 20% per goal) and transfer them to this goal to reach it faster.'**
+  String get accelerateGoalDesc;
+
+  /// No description provided for @requiredMonthlyIncrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Required Monthly Increase Amount'**
+  String get requiredMonthlyIncrease;
+
+  /// No description provided for @pleaseEnterIncreaseAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter increase amount'**
+  String get pleaseEnterIncreaseAmount;
+
+  /// No description provided for @activateAcceleration.
+  ///
+  /// In en, this message translates to:
+  /// **'Activate Acceleration'**
+  String get activateAcceleration;
+
+  /// No description provided for @accelerationSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal acceleration activated and allocations redistributed successfully ⚡'**
+  String get accelerationSuccess;
+
+  /// No description provided for @deleteGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Goal'**
+  String get deleteGoalTitle;
+
+  /// No description provided for @deleteGoalConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to permanently delete the goal \"{name}\" and its contribution history?'**
+  String deleteGoalConfirm(Object name);
+
+  /// No description provided for @confirmDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm Delete'**
+  String get confirmDelete;
+
+  /// No description provided for @deleteGoalSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal deleted successfully'**
+  String get deleteGoalSuccess;
+
+  /// No description provided for @expectedDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Expected: {months} months'**
+  String expectedDuration(Object months);
 }
 
 class _AppLocalizationsDelegate

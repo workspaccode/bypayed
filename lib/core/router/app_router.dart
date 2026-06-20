@@ -8,11 +8,18 @@ import 'package:bypayed/features/debts/presentation/pages/debt_detail_page.dart'
 import 'package:bypayed/features/budget/domain/entities/budget_entity.dart';
 import 'package:bypayed/features/budget/presentation/cubit/budget_cubit.dart';
 import 'package:bypayed/features/budget/presentation/pages/set_budget_page.dart';
+import 'package:bypayed/features/goals/presentation/cubit/goals_cubit.dart';
+import 'package:bypayed/features/goals/presentation/pages/add_goal_page.dart';
+import 'package:bypayed/features/goals/presentation/pages/goal_detail_page.dart';
 import 'package:bypayed/features/income/presentation/cubit/income_cubit.dart';
 import 'package:bypayed/features/income/presentation/pages/add_income_source_page.dart';
 import 'package:bypayed/features/main_layout/presentation/pages/main_layout_page.dart';
 import 'package:bypayed/features/onboarding/presentation/pages/onboarding_page.dart';
 import 'package:bypayed/features/splash/presentation/pages/splash_page.dart';
+import 'package:bypayed/features/supplies/presentation/cubit/supplies_cubit.dart';
+import 'package:bypayed/features/supplies/presentation/pages/add_supply_page.dart';
+import 'package:bypayed/features/salary_ritual/presentation/cubit/salary_ritual_cubit.dart';
+import 'package:bypayed/features/salary_ritual/presentation/pages/salary_ritual_page.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
@@ -77,6 +84,46 @@ final appRouter = GoRouter(
         return BlocProvider.value(
           value: sl<BudgetCubit>(),
           child: SetBudgetPage(existingBudget: budget),
+        );
+      },
+    ),
+    GoRoute(
+      path: AppRoutes.addGoal,
+      builder: (context, state) {
+        return BlocProvider.value(
+          value: sl<GoalsCubit>(),
+          child: const AddGoalPage(),
+        );
+      },
+    ),
+    GoRoute(
+      path: '${AppRoutes.goalDetail}/:id',
+      builder: (context, state) {
+        final id = int.parse(state.pathParameters['id']!);
+        return BlocProvider.value(
+          value: sl<GoalsCubit>(),
+          child: GoalDetailPage(goalId: id),
+        );
+      },
+    ),
+    GoRoute(
+      path: AppRoutes.addSupply,
+      builder: (context, state) {
+        return MultiBlocProvider(
+          providers: [
+            BlocProvider.value(value: sl<SuppliesCubit>()),
+            BlocProvider.value(value: sl<GoalsCubit>()),
+          ],
+          child: const AddSupplyPage(),
+        );
+      },
+    ),
+    GoRoute(
+      path: AppRoutes.salaryRitual,
+      builder: (context, state) {
+        return BlocProvider.value(
+          value: sl<SalaryRitualCubit>(),
+          child: const SalaryRitualPage(),
         );
       },
     ),
