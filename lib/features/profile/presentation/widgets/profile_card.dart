@@ -3,7 +3,7 @@ import 'package:bypayed/core/theme/app_radius.dart';
 import 'package:bypayed/core/theme/app_spacing.dart';
 import 'package:bypayed/core/theme/app_text_styles.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/stats_row.dart';
+import 'stats_row.dart';
 import 'package:flutter/material.dart';
 
 class ProfileCard extends StatelessWidget {

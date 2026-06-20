@@ -3,96 +3,51 @@ import 'package:flutter/material.dart';
 class AppRadius {
   AppRadius._();
 
-  // ── Scale ──
+  static const double sm   = 6;
+  static const double md   = 8;
+  static const double lg   = 12;
+  static const double xl   = 16;
+  static const double xl2  = 20;
+  static const double full = 999;
 
-  ///   8px — tags, chips, badges, toggles
-  static const double sm = 8.0;
+  // BorderRadius جاهزة
+  static const BorderRadius bSm   = BorderRadius.all(Radius.circular(sm));
+  static const BorderRadius bMd   = BorderRadius.all(Radius.circular(md));
+  static const BorderRadius bLg   = BorderRadius.all(Radius.circular(lg));
+  static const BorderRadius bXl   = BorderRadius.all(Radius.circular(xl));
+  static const BorderRadius bXl2  = BorderRadius.all(Radius.circular(xl2));
+  static const BorderRadius bFull = BorderRadius.all(Radius.circular(full));
 
-  ///  12px — buttons, inputs, icon wrappers
-  static const double md = 12.0;
+  // Card nested radius (outer - padding)
+  static BorderRadius nested(double outerRadius, double padding) =>
+      BorderRadius.all(Radius.circular((outerRadius - padding).clamp(0, outerRadius)));
 
-  ///  16px — compact cards, transaction rows
-  static const double lg = 16.0;
-
-  ///  20px — action buttons (CTA)
-  static const double xl = 20.0;
-
-  ///  24px — primary cards, settings sections
-  static const double xxl = 24.0;
-
-  ///  28–32px — hero cards, identity card
-  static const double xxxl = 28.0;
-    ///  32px — pie chart center space
-  static const double pieCenter = 32.0;
-
-
-  /// 9999 — fully circular (avatars, FAB)
-  static const double full = 9999.0;
-
-  // ── Semantic Aliases ──
-
-  /// Tag / chip / badge radius.
+  // ── Backward-Compatible Aliases ──
   static const double tag = sm;
-
-  /// Button radius (global --radius anchor).
-  static const double button = xl;
-
-  /// Text-field / input radius.
-  static const double input = md;
-
-  /// Standard card radius.
-  static const double card = xxl;
-
-  /// Hero / identity card radius.
-  static const double heroCard = xxxl;
-
-  /// Icon wrapper (32 px container) radius.
+  static const double button = xl2; 
+  static const double input = lg;   
+  static const double card = xl2;   
+  static const double heroCard = 28;
+  static const double xxl = xl2;
+  static const double xxxl = 28;
   static const double iconWrapper = md;
+  static const double sheet = xl2;
 
-  /// Bottom-sheet top corners.
-  static const double sheet = xxl;
+  static const BorderRadius smAll = bSm;
+  static const BorderRadius mdAll = bMd;
+  static const BorderRadius lgAll = bLg;
+  static const BorderRadius xlAll = bXl;
+  static const BorderRadius xxlAll = bXl2;
+  static const BorderRadius xxxlAll = BorderRadius.all(Radius.circular(28));
+  static const BorderRadius fullAll = bFull;
 
-  // ── BorderRadius Constants ──
-
-  static const BorderRadius smAll = BorderRadius.all(Radius.circular(sm));
-  static const BorderRadius mdAll = BorderRadius.all(Radius.circular(md));
-  static const BorderRadius lgAll = BorderRadius.all(Radius.circular(lg));
-  static const BorderRadius xlAll = BorderRadius.all(Radius.circular(xl));
-  static const BorderRadius xxlAll = BorderRadius.all(Radius.circular(xxl));
-  static const BorderRadius xxxlAll = BorderRadius.all(Radius.circular(xxxl));
-  static const BorderRadius fullAll = BorderRadius.all(Radius.circular(full));
-
-  // ── RoundedRectangleBorder Constants ──
-
-  static const RoundedRectangleBorder smBorder = RoundedRectangleBorder(
-    borderRadius: smAll,
-  );
-
-  static const RoundedRectangleBorder mdBorder = RoundedRectangleBorder(
-    borderRadius: mdAll,
-  );
-
-  static const RoundedRectangleBorder lgBorder = RoundedRectangleBorder(
-    borderRadius: lgAll,
-  );
-
-  static const RoundedRectangleBorder xlBorder = RoundedRectangleBorder(
-    borderRadius: xlAll,
-  );
-
-  static const RoundedRectangleBorder xxlBorder = RoundedRectangleBorder(
-    borderRadius: xxlAll,
-  );
-
-  static const RoundedRectangleBorder xxxlBorder = RoundedRectangleBorder(
-    borderRadius: xxxlAll,
-  );
-
-  static const RoundedRectangleBorder fullBorder = RoundedRectangleBorder(
-    borderRadius: fullAll,
-  );
-
-  // ── Sheet Shape (top-only rounding) ──
+  static const RoundedRectangleBorder smBorder = RoundedRectangleBorder(borderRadius: smAll);
+  static const RoundedRectangleBorder mdBorder = RoundedRectangleBorder(borderRadius: mdAll);
+  static const RoundedRectangleBorder lgBorder = RoundedRectangleBorder(borderRadius: lgAll);
+  static const RoundedRectangleBorder xlBorder = RoundedRectangleBorder(borderRadius: xlAll);
+  static const RoundedRectangleBorder xxlBorder = RoundedRectangleBorder(borderRadius: xxlAll);
+  static const RoundedRectangleBorder xxxlBorder = RoundedRectangleBorder(borderRadius: xxxlAll);
+  static const RoundedRectangleBorder fullBorder = RoundedRectangleBorder(borderRadius: fullAll);
 
   static const RoundedRectangleBorder sheetShape = RoundedRectangleBorder(
     borderRadius: BorderRadius.vertical(top: Radius.circular(sheet)),

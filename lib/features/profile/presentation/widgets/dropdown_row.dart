@@ -1,7 +1,7 @@
 import 'package:bypayed/core/theme/app_colors.dart';
 import 'package:bypayed/core/theme/app_spacing.dart';
 import 'package:bypayed/core/theme/app_text_styles.dart';
-import 'package:bypayed/shared/widgets/settings_row.dart';
+import 'settings_row.dart';
 import 'package:flutter/material.dart';
 
 class DropdownRow extends StatelessWidget {

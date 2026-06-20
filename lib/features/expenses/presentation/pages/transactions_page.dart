@@ -10,8 +10,8 @@ import 'package:bypayed/features/expenses/presentation/cubit/transaction_cubit.d
 import 'package:bypayed/features/expenses/presentation/cubit/transaction_state.dart';
 import 'package:bypayed/features/expenses/presentation/widgets/transaction_card.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/filter_chip_widget.dart';
-import 'package:bypayed/shared/widgets/search_bar.dart' as app_search;
+import '../widgets/filter_chip_widget.dart';
+import '../widgets/search_bar.dart' as app_search;
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';

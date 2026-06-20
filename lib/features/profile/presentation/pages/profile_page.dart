@@ -8,8 +8,8 @@ import 'package:bypayed/features/profile/presentation/cubit/profile_state.dart';
 import 'package:bypayed/features/profile/presentation/widgets/budget_progress_section.dart';
 import 'package:bypayed/features/profile/presentation/widgets/profile_card.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/action_row.dart';
-import 'package:bypayed/shared/widgets/stats_row.dart';
+import '../widgets/action_row.dart';
+import '../widgets/stats_row.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

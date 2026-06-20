@@ -7,7 +7,7 @@ import 'package:bypayed/core/utils/date_formatter.dart';
 import 'package:bypayed/features/expenses/domain/entities/transaction_entity.dart';
 import 'package:bypayed/features/home/presentation/widgets/section_header.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/transaction_row.dart';
+import 'package:bypayed/features/expenses/presentation/widgets/transaction_row.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 

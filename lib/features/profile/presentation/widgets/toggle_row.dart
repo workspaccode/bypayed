@@ -1,5 +1,5 @@
 import 'package:bypayed/core/theme/app_colors.dart';
-import 'package:bypayed/shared/widgets/settings_row.dart';
+import 'settings_row.dart';
 import 'package:flutter/material.dart';
 
 class ToggleRow extends StatefulWidget {

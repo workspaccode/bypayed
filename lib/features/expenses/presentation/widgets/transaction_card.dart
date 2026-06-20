@@ -1,7 +1,7 @@
 import 'package:bypayed/core/theme/app_colors.dart';
 import 'package:bypayed/core/theme/app_radius.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/transaction_row.dart';
+import 'transaction_row.dart';
 import 'package:flutter/material.dart';
 
 class TransactionCard extends StatelessWidget {

@@ -1,7 +1,7 @@
 import 'package:bypayed/core/theme/app_colors.dart';
 import 'package:bypayed/core/theme/app_spacing.dart';
 import 'package:bypayed/l10n/app_localizations.dart';
-import 'package:bypayed/shared/widgets/quick_action_button.dart';
+import 'quick_action_button.dart';
 import 'package:flutter/material.dart';
 
 class QuickActionsRow extends StatelessWidget {

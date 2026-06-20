@@ -40,6 +40,7 @@ import 'package:bypayed/features/income/data/repositories/income_repository_impl
 import 'package:bypayed/features/income/domain/repositories/income_repository.dart';
 import 'package:bypayed/features/income/presentation/cubit/income_cubit.dart';
 import 'package:bypayed/features/profile/presentation/cubit/profile_cubit.dart';
+import 'package:bypayed/core/theme/theme_controller.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -57,6 +58,11 @@ Future<void> init() async {
   // ── SharedPreferences ──
   final prefs = await SharedPreferences.getInstance();
   sl.registerLazySingleton(() => prefs);
+
+  // ── ThemeController ──
+  sl.registerSingleton<ThemeController>(
+    ThemeController(sl<SharedPreferences>()),
+  );
 
   // ── Initialize Notifications ──
   await sl<NotificationService>().initialize();
